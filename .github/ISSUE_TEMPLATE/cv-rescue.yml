@@ -1,0 +1,43 @@
+name: CV Rescue inquiry
+description: Ask about scope and availability without sharing personal data.
+title: "CV Rescue inquiry"
+labels:
+  - inquiry
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Do not attach your CV or include your name, email, phone number, address, employer details, or other personal data.
+  - type: input
+    id: target_role
+    attributes:
+      label: Target role
+      description: Use only the generic role title, such as “Account Executive.”
+      placeholder: Account Executive
+    validations:
+      required: true
+  - type: input
+    id: deadline
+    attributes:
+      label: Deadline
+      placeholder: 14 August 2026
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: CV language
+      options:
+        - English
+        - Greek
+        - Greek and English
+        - Other
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy confirmation
+      options:
+        - label: I have not included or attached personal data or my CV in this public issue.
+          required: true
